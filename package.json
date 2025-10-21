@@ -1,0 +1,22 @@
+{
+  "name": "cdsapi",
+  "version": "0.0.0",
+  "description": "NON OFFICIAL CDSAPI nodejs realization",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sigarachi/cdsapi.git"
+  },
+  "keywords": [
+    "CDSAPI"
+  ],
+  "author": "Maksim Dmitriev <sigarachi@yandex.ru>",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sigarachi/cdsapi/issues"
+  },
+  "homepage": "https://github.com/sigarachi/cdsapi#readme"
+}
